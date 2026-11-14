@@ -12,6 +12,15 @@ karpathy의 [autoresearch](https://github.com/karpathy/autoresearch)(에이전�
 
 ---
 
+## 아키텍처
+
+<img src="docs/architecture.png" width="760" alt="시스템 아키텍처">
+
+시스템 구성과 데이터 흐름을 한 장으로 정리했다.
+그림은 [Excalidraw 보드](https://app.excalidraw.com/s/71iHvWeZdL/1geFZg7kHLH)에서 그대로 열어 고칠 수 있다.
+
+---
+
 ## 🧩 키트 4요소 매핑
 
 | 요소 | 이 프로젝트에서 | 코드 |
